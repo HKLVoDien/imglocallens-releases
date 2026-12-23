@@ -1,0 +1,42 @@
+# Mission: Bug report form for ImgLocalLens (English and Vietnamese).
+# Author: DienJVo
+# Version: 1.0.0
+name: Something is broken / Báo lỗi
+description: Tell us what went wrong. / Cho biết lỗi bạn gặp.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Please leave out your Pro key, email address, and private images or file names.
+        **Trang này ai cũng xem được.** Đừng đăng key Pro, email, ảnh hay tên file riêng tư.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened? / Chuyện gì xảy ra?
+      description: What did you do, what did you expect, and what did you see? / Bạn làm gì, mong đợi gì, và thấy gì?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version / Phiên bản app
+      placeholder: "1.3.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: System / Hệ điều hành
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: device-info
+    attributes:
+      label: Device info / Thông tin máy
+      description: In the app, open the Guide and press "Sao chép thông tin máy" (copy device info), then paste it here. / Trong app, mở Hướng dẫn, bấm "Sao chép thông tin máy" rồi dán vào đây.
+      render: text

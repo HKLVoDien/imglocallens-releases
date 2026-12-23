@@ -1,0 +1,8 @@
+# Mission: Issue chooser settings: no blank issues, private matters go to email.
+# Author: DienJVo
+# Version: 1.0.0
+blank_issues_enabled: false
+contact_links:
+  - name: Pro key, refund or anything private / Key Pro, hoàn tiền, việc riêng
+    url: https://imglls.dienjvo.com/#contact
+    about: Issues are public. Please use email or the feedback form instead. / Issues ai cũng xem được, hãy dùng email hoặc form góp ý.

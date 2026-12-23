@@ -1,0 +1,18 @@
+# Mission: Feature request form for ImgLocalLens (English and Vietnamese).
+# Author: DienJVo
+# Version: 1.0.0
+name: Idea / Đề xuất
+description: Suggest something you would like to have. / Đề xuất điều bạn muốn có.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do? / Bạn muốn làm được gì?
+      description: This page is public, so please leave out private details. / Trang này ai cũng xem được, đừng đăng thông tin riêng tư.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today? / Hiện bạn làm việc đó thế nào?
